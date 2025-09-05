@@ -1,0 +1,104 @@
+body{
+   font-family: "Poppins", sans-serif;
+   background: url(../images/bg-desktop.svg) center center no-repeat;
+   background-color: hsl(257, 40%, 49%);
+   background-size: cover;
+   height: 89vh;
+}
+
+.header .logo{
+    padding: 60px 60px;
+}
+
+.main{
+    display: flex;
+    color: #fff;
+    position: relative;
+}
+
+.main .container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main .container .illustration{
+    padding: 10px 70px;
+}
+
+.main .info{
+    margin: 20px;
+    padding-bottom: 150px; 
+}
+
+.main .info .info-community h1{
+    font-size: 50px;
+    font-weight: 500;
+    line-height: 80px;
+}
+
+.main .info .info-community p{
+    font-size: 14px;
+    font-weight: 400px;
+    padding-top: 10px;
+    width: 700px;
+}
+
+.main .btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 20px;
+    position: absolute;
+    
+    
+}
+
+.main .btn .btn-register{
+    padding: 20px 70px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer; 
+    background-color: #fff;
+    font-size: 16px;
+    font-weight: 400;
+    color: blueviolet;
+     box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.3);
+     letter-spacing: 1px;
+}
+
+.main .btn .btn-register:hover{
+    color: #fff;
+    background-color: hsl(300, 69%, 71%);
+    transition: 0.3s;
+}
+
+.footer{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    position: relative;
+}
+
+.footer .social{
+  position: absolute;
+  bottom: -100px;
+  right: 150px;       
+}
+
+.footer .social i{
+    font-size: 30px;
+    color: #fff;
+    padding: 5px; 
+    cursor: pointer;
+}
+
+.footer .social i:hover{
+    color: hsl(300, 69%, 71%);
+    transition: 0.3s;
+}
+
+
+
+
